@@ -1,0 +1,79 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family:"google Sans",sans-serif;
+font-weight: bolder;
+}
+
+
+body{
+background-image: url(mountain.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+min-height: 100vh;
+   position: relative;
+}
+
+.clock-container{
+background-color:rgba(130, 168, 207,0.6);
+backdrop-filter: blur(10px);
+width: 45%;
+height: 15rem;
+position:absolute;
+left: 50%;
+top:50%;
+transform: translate(-50%,-50%);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius:1.2rem;
+gap: 2rem;
+z-index: 100;
+}
+
+
+
+.clock-container span{
+    font-size:5rem;
+    font-weight:100;
+  display: inline-block;
+  text-align: center;
+  position: relative;
+  letter-spacing: 5px;
+}
+
+.clock-container #hrs::after{
+    content: "HOURS";
+    font-size: 20px;
+    letter-spacing: 5PX;
+    color: black;
+    position: absolute;
+ bottom: -10px;
+    left:50%;
+    transform: translateX(-50%);
+}
+
+.clock-container #mins::after{
+    content: "MINUTES";
+    font-size: 20px;
+    color: black;
+    position: absolute;
+ bottom: -10px;
+    left: 0;
+     left:50%;
+    transform: translateX(-50%);
+}
+.clock-container #sec::after{
+    content: "SECONDS";
+    font-size: 20px;
+    color: black;
+    position: absolute;
+ bottom: -10px;
+    left: 0;
+     left:50%;
+    transform: translateX(-50%);
+}
+
